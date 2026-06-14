@@ -1,0 +1,7 @@
+# Install PyTorch with CUDA separately (see README). These are the rest:
+transformers>=4.40
+opencv-contrib-python>=4.9
+numpy>=1.24
+pillow>=10.0
+imageio>=2.31
+imageio-ffmpeg>=0.4
